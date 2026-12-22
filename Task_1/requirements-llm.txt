@@ -1,0 +1,7 @@
+-r requirements.txt
+# Use a CUDA-compatible PyTorch build. Recorded versions are in each JSON.
+torch>=2.6
+transformers==4.57.6
+accelerate>=1.2,<2
+bitsandbytes==0.51.0
+sentencepiece==0.2.1

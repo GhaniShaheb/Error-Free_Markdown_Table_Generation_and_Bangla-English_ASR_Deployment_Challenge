@@ -1,0 +1,12 @@
+torch>=2.8
+transformers==5.20.2
+safetensors
+numpy
+scipy
+soundfile>=0.13
+fastapi
+uvicorn
+python-multipart
+requests
+streamlit>=1.42
+httpx

@@ -1,0 +1,8 @@
+**/.venv/
+**/__pycache__/
+*.pyc
+*.zip
+*.safetensors
+**/.ipynb_checkpoints/
+**/final_hybrid_checkpoint/
+.env

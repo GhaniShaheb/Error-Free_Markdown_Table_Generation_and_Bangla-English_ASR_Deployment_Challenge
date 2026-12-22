@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "heldout_fraction": 0.2,
+  "forced_dev_rows": [
+    0,
+    1,
+    10,
+    17,
+    23,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    79,
+    81,
+    84,
+    87,
+    94,
+    95,
+    96,
+    97,
+    98
+  ],
+  "verification": {
+    "every_row_assigned_exactly_once": true,
+    "split_values_valid": true,
+    "no_raw_text_in_both_sets": true,
+    "each_group_id_has_one_split": true,
+    "rows_partitioned": true,
+    "forced_rows_in_dev": true,
+    "heldout_group_count_as_expected": true,
+    "groups_total": 93,
+    "groups_dev": 74,
+    "groups_heldout": 19,
+    "rows_dev": 81,
+    "rows_heldout": 19
+  },
+  "splits": {
+    "dev": {
+      "rows": 81,
+      "groups": 74,
+      "rows_in_duplicate_groups": 13,
+      "raw_length_mean_chars": 4377.4,
+      "raw_length_min_chars": 1229,
+      "raw_length_max_chars": 11987
+    },
+    "heldout": {
+      "rows": 19,
+      "groups": 19,
+      "rows_in_duplicate_groups": 0,
+      "raw_length_mean_chars": 4535.3,
+      "raw_length_min_chars": 2374,
+      "raw_length_max_chars": 6611
+    }
+  }
+}
